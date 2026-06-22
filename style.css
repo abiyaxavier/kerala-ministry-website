@@ -1,0 +1,298 @@
+/* =========================
+        GENERAL STYLE
+========================= */
+
+body {
+    background-color: #f5f7f2;
+    font-family: Georgia, serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================
+        NAVIGATION BAR
+========================= */
+
+.navbar {
+    background: linear-gradient(90deg, #0b5d3b, #1b8a5a) !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 18px;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: gold !important;
+}
+
+
+/* =========================
+        HOME PAGE IMAGE
+========================= */
+
+.image-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.image-section img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #0b5d3b;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.4s;
+}
+
+.image-section img:hover {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+        HEADINGS
+========================= */
+
+h1 {
+    text-align: center;
+    color: #0b5d3b;
+    font-size: 40px;
+    margin-top: 25px;
+}
+
+h2, h3, h4 {
+    color: #14532d;
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+/* =========================
+        PARAGRAPHS
+========================= */
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+    padding: 0 50px;
+}
+
+
+/* =========================
+        MINISTERS PAGE
+========================= */
+
+.row {
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.col {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 18rem !important;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 5px solid #0b5d3b;
+}
+
+.card-body {
+    text-align: center;
+    padding: 20px;
+}
+
+.card-title {
+    color: #0b5d3b;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #555;
+    font-size: 15px;
+    min-height: 80px;
+}
+
+
+/* =========================
+        BUTTONS
+========================= */
+
+.btn {
+    background-color: #0b5d3b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 22px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #1b8a5a;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+/* =========================
+      MINISTER PROFILE IMAGE
+========================= */
+
+.container img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #0b5d3b;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+/* =========================
+        CONTACT FORM
+========================= */
+
+form {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.form-label {
+    color: #0b5d3b;
+    font-weight: bold;
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #0b5d3b;
+    box-shadow: 0 0 10px rgba(11,93,59,0.3);
+}
+
+
+/* =========================
+      CONTACT DETAILS BOX
+========================= */
+
+.contact-details {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.contact-details p {
+    padding: 0;
+}
+
+
+/* =========================
+            FOOTER
+========================= */
+
+footer {
+    background: linear-gradient(90deg, #0b5d3b, #1b8a5a);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+footer p {
+    color: white;
+    margin: 5px;
+}
+
+
+/* =========================
+       RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .image-section img {
+        width: 90%;
+        height: auto;
+    }
+
+    .card {
+        width: 100% !important;
+        max-width: 320px;
+    }
+
+    .container img {
+        width: 180px;
+        height: 220px;
+    }
+
+    form,
+    .contact-details {
+        width: 90%;
+        padding: 20px;
+    }
+}
